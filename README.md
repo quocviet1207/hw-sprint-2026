@@ -1,8 +1,7 @@
 # hw-sprint-2026
 Lane ranking:
-1. Computer Architecture
-2. ASIC Design
+1. Computer Architecture & ASIC Design (tie)
 3. Design Verification
 4. Circuit Design
 
-Now currently choosing Computer Architecture
+Now currently choosing ASIC Design (RTL), runner-up/back-up will be Computer Architecture.
